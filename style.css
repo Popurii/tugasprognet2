@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+    background-color: #fafafa;
+    margin: 0;
+    padding: 15px;
+    
+    display: grid;
+    grid-template-areas:
+        "header  header"
+        "sidebar konten"
+        "footer  footer";
+    
+    grid-template-columns: 250px 1fr; 
+    grid-template-rows: auto 1fr auto; 
+    min-height: 100vh;
+    gap: 15px;
+}
+
+header {
+    grid-area: header;
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    border-radius: 8px;
+}
+
+nav {
+    grid-area: sidebar;
+    background-color: #e0e0e0;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+main.konten {
+    grid-area: konten;
+    
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-content: flex-start;
+}
+
+footer {
+    grid-area: footer;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 0;
+    border-radius: 8px;
+}
+
+section {
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    
+    flex-basis: 350px;
+    flex-grow: 1;
+}
+
+nav a {
+    color: #333;
+    margin: 0 0 15px 0;
+    text-decoration: none;
+    font-size: 16px;
+    display: block;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+img {
+    border-radius: 8px;
+    max-width: 100%;
+    height: auto;
+}
+
+ul, ol {
+    padding-left: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #f4f4f4;
+}
+
+form {
+    width: 100%;
+    max-width: 500px;
+    margin: 0;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 7px;
+    margin-bottom: 10px;
+}
+
+form button {
+    width: 100%;
+    padding: 8px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+form button:hover {
+    background-color: #45a049;
+}
